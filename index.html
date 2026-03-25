@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eslam Ali | Portfolio</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#0f172a; color:#fff; scroll-behavior:smooth; }
+    header { text-align:center; padding:60px 20px; background:linear-gradient(135deg,#1e293b,#0f172a); animation:fadeIn 1.5s ease; }
+    header h1 { font-size:2.8rem; margin:0; }
+    header p { color:#94a3b8; }
+    section { padding:50px 20px; max-width:1100px; margin:auto; animation:fadeUp 1s ease; }
+    h2 { border-bottom:2px solid #38bdf8; padding-bottom:10px; }
+    .skills span { display:inline-block; background:#38bdf8; color:#000; padding:8px 12px; margin:5px; border-radius:5px; transition:.3s; }
+    .skills span:hover { transform:scale(1.1); }
+    .projects { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card { background:#1e293b; padding:20px; border-radius:12px; transition:.3s; }
+    .card:hover { transform:translateY(-10px); }
+    .card img { width:100%; border-radius:10px; margin-bottom:10px; }
+    .card a { color:#38bdf8; text-decoration:none; }
+    .contact a { display:block; color:#38bdf8; margin:10px 0; }
+    footer { text-align:center; padding:20px; background:#1e293b; margin-top:30px; }
+    @keyframes fadeIn { from{opacity:0} to{opacity:1} }
+    @keyframes fadeUp { from{opacity:0; transform:translateY(20px)} to{opacity:1; transform:translateY(0)} }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Eslam Ali</h1>
+  <p>Web Developer | React | Node.js</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>I am a passionate web developer focused on building scalable, clean, and user-friendly applications that solve real-world problems.</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>MongoDB</span>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <img src="https://picsum.photos/400/200?random=1" alt="project">
+      <h3>Hospital System</h3>
+      <p>Full hospital management system with booking & patient tracking.</p>
+      <a href="https://github.com/Eslam-Ali202">View Code</a>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/400/200?random=2" alt="project">
+      <h3>E-commerce Store</h3>
+      <p>Online store with cart, authentication, and payment integration.</p>
+      <a href="https://github.com/Eslam-Ali202">View Code</a>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/400/200?random=3" alt="project">
+      <h3>Admin Dashboard</h3>
+      <p>Analytics dashboard with charts and role-based access.</p>
+      <a href="https://github.com/Eslam-Ali202">View Code</a>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/400/200?random=4" alt="project">
+      <h3>Freelance Platform Clone</h3>
+      <p>Platform for posting jobs and hiring freelancers.</p>
+      <a href="https://github.com/Eslam-Ali202">View Code</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="contact">
+    <a href="mailto:eslamalimahrous@gmail.com"> eslamalimahrous@gmail.com </a>
+    <a href="https://www.linkedin.com/in/eslam-ali-b3524b272">https://www.linkedin.com/in/eslam-ali-b3524b272</a>
+    <a href="https://github.com/Eslam-Ali202">https://github.com/Eslam-Ali202</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Eslam Ali</p>
+</footer>
+
+</body>
+</html>
